@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VERVANG door een sfeerfoto van de praatspeelkamer of praktijkruimte (liggend formaat, ongeveer 16:9) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="ruimteTitle ruimteDesc" preserveAspectRatio="xMidYMid slice">
+  <title id="ruimteTitle">Sfeerbeeld van de praktijkruimte (placeholder)</title>
+  <desc id="ruimteDesc">Tijdelijke illustratie ter vervanging van een foto van de praatspeelkamer: een schetsmatige, warme kamercompositie met raam, zitkussens en een plant in de huisstijlkleuren, met bijschrift</desc>
+  <rect width="800" height="450" fill="#FBF7F2"/>
+  <rect x="0" y="330" width="800" height="120" fill="#F2E9DD"/>
+  <rect x="80" y="90" width="200" height="220" rx="12" fill="#FFFFFF" stroke="#E7DDD0" stroke-width="2"/>
+  <rect x="100" y="110" width="160" height="180" rx="6" fill="#CFE7E2"/>
+  <path d="M180 110v180M100 200h160" stroke="#FFFFFF" stroke-width="4"/>
+  <rect x="340" y="220" width="190" height="110" rx="22" fill="#E0773A"/>
+  <circle cx="380" cy="240" r="26" fill="#F4C9A8"/>
+  <circle cx="490" cy="244" r="22" fill="#5BA89A"/>
+  <g transform="translate(640 250)">
+    <rect x="-24" y="40" width="48" height="40" rx="8" fill="#C7622A"/>
+    <ellipse cx="-14" cy="20" rx="20" ry="34" fill="#5BA89A" transform="rotate(-18 -14 20)"/>
+    <ellipse cx="14" cy="14" rx="18" ry="32" fill="#8FAE92" transform="rotate(16 14 14)"/>
+  </g>
+  <text x="400" y="400" text-anchor="middle" font-family="Poppins, Segoe UI, sans-serif" font-size="22" font-weight="600" fill="#6B6661">Sfeerbeeld: de praatspeelkamer</text>
+</svg>

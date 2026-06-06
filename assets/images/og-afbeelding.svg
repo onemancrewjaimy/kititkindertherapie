@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VERVANG door een gedeelde social media afbeelding (1200 x 630, met logo en de tekst Van klacht naar kracht) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="KiKiT, Kind in Kracht Integratieve Therapie. Van klacht naar kracht (placeholder deelafbeelding)">
+  <rect width="1200" height="630" fill="#FBF7F2"/>
+  <circle cx="980" cy="120" r="220" fill="#F4C9A8" opacity="0.5"/>
+  <circle cx="120" cy="540" r="240" fill="#CFE7E2" opacity="0.55"/>
+  <g transform="translate(195 295)">
+    <path d="M0 56c0 -13 0 -23 0 -32" fill="none" stroke="#8FAE92" stroke-width="4.5" stroke-linecap="round"/>
+    <ellipse cx="-22" cy="-2" rx="32" ry="17" fill="#5BA89A" transform="rotate(-36 -22 -2)"/>
+    <ellipse cx="22" cy="-2" rx="32" ry="17" fill="#E0773A" transform="rotate(36 22 -2)"/>
+    <circle cx="0" cy="6" r="8" fill="#FBF7F2"/>
+  </g>
+  <text x="320" y="300" font-family="Poppins, Segoe UI, sans-serif" font-size="54" font-weight="700" fill="#3A3A3A">KiKiT</text>
+  <text x="320" y="350" font-family="Poppins, Segoe UI, sans-serif" font-size="26" font-weight="600" fill="#C7622A">Van klacht naar kracht</text>
+  <text x="320" y="392" font-family="Nunito, Segoe UI, sans-serif" font-size="20" fill="#6B6661">Kind en jongerentherapie in Purmerend</text>
+</svg>

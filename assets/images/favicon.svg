@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VERVANG eventueel door een eigen favicon op basis van het echte logo -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Beeldmerk van KiKiT: twee bladvormen die samen groeien uit een kiem, in groen en oranje">
+  <rect width="64" height="64" rx="16" fill="#FBF7F2"/>
+  <path d="M32 50c0 -8 0 -13 0 -18" fill="none" stroke="#8FAE92" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="23" cy="29" rx="12" ry="6.5" fill="#5BA89A" transform="rotate(-36 23 29)"/>
+  <ellipse cx="41" cy="29" rx="12" ry="6.5" fill="#E0773A" transform="rotate(36 41 29)"/>
+  <circle cx="32" cy="33" r="3.4" fill="#FBF7F2"/>
+</svg>
